@@ -29,7 +29,7 @@ These tools do not star repositories or change GitHub accounts. Agents without W
 - https://downright.cc/llms-full.txt - this file followed by every Markdown page below, in one document
 - https://downright.cc/ - product argument and interactive document demos
 - https://downright.cc/download/ - signed macOS download and install choices
-- https://github.com/ezzy1630/Downright/releases/tag/auto-4b7f1280fedfeff56b0823aaf10798a274b57463 - current release notes
+- https://github.com/ezzy1630/Downright/releases/tag/auto-0ffaef8cd57de220685ef27c4dc5d878f270b05a - current release notes
 - https://downright.cc/releases/1.0.16/ - historical 1.0.16 release record
 - https://downright.cc/themes/ - six source-derived themes
 - https://downright.cc/changelog/ - generated native-app changelog
@@ -61,8 +61,8 @@ These tools do not star repositories or change GitHub accounts. Agents without W
 
 ## Source and evidence
 
-- App payload commit: 4b7f1280fedfeff56b0823aaf10798a274b57463
-- Payload generated: 2026-11-26T21:46:37.720Z
+- App payload commit: 0ffaef8cd57de220685ef27c4dc5d878f270b05a
+- Payload generated: 2026-12-02T21:07:15.366Z
 - Historical benchmark corpus: 120,825 characters / 4,885 lines
 - Historical benchmark date: 2026-08-06
 - Historical benchmark qualification: Historical baseline only. Not a cross-machine claim.
@@ -165,8 +165,8 @@ Apple M4 / macOS 27.0, 2026-10-27. p95 latency, fastest baseline versus slowest 
 ## Source
 
 - Repository: https://github.com/ezzy1630/Downright
-- App payload commit: 4b7f1280fedfeff56b0823aaf10798a274b57463
-- App payload generated: 2026-11-26T21:46:37.720Z
+- App payload commit: 0ffaef8cd57de220685ef27c4dc5d878f270b05a
+- App payload generated: 2026-12-02T21:07:15.366Z
 - Supported extensions: .md .markdown .mdown .mkd .mdx .mdc .qmd .rmd
 
 Download: https://github.com/ezzy1630/Downright/releases/latest/download/Downright.dmg
@@ -256,6 +256,54 @@ Source: https://downright.cc/changelog.md
 # Downright changelog
 
 Generated from the native app CHANGELOG.md payload.
+
+## 1.0.30 · Fixed
+
+Typing with Find open updates the matches in place. After you close Find, ⌘G still takes you to the next match.
+
+## 1.0.30 · Fixed
+
+Scrolling just after typing keeps the line you scrolled to while the document finishes updating.
+
+## 1.0.30 · Fixed
+
+Find in Selection uses the text you selected in the active pane. Replace All stays within that selection.
+
+## 1.0.30 · Fixed
+
+Each split pane keeps its own selection and reading position when another app edits the file. Closing the split keeps your place in the active pane.
+
+## 1.0.30 · Fixed
+
+Discarding edits after a split-pane Replace All restores the saved text without crashing.
+
+## 1.0.30 · Fixed
+
+When another app saves the same text, Downright treats it as saved. Undo still works and prompts you to save if you close with earlier text.
+
+## 1.0.30 · Fixed
+
+Downright shows a warning if it can’t read an external change. Your edits and any pending conflict stay available while it waits for a readable version.
+
+## 1.0.30 · Fixed
+
+Tidy refreshes a preview that changed while you were reviewing it. Table edits apply in one undo step when you click Done. Cancel discards the draft.
+
+## 1.0.30 · Fixed
+
+Workspace search opens the correct word and line in UTF-16 files and files with mixed line endings.
+
+## 1.0.30 · Fixed
+
+An animated image you started keeps playing when you edit elsewhere in the document.
+
+## 1.0.28 · Added
+
+Simplified Chinese (zh-Hans) localization for the macOS app and Quick Look preview extension, including menus, settings, panels, alerts, and bilingual Command Palette search. Downright follows the macOS language by default and adds an explicit language selector in Settings → General → Language.
+
+## 1.0.28 · Added
+
+Thanks to [@DHKun](https://github.com/DHKun) for the translation and localization work.
 
 ## 1.0.27 · Fixed
 
@@ -669,7 +717,7 @@ Clicking a link, footnote, task, or heading teleported the camera. Every in-docu
 
 Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned).
 
-Source commit: 4b7f1280fedfeff56b0823aaf10798a274b57463
+Source commit: 0ffaef8cd57de220685ef27c4dc5d878f270b05a
 
 ---
 
@@ -1103,14 +1151,14 @@ This is the current launch record for the approved site plan. The site does not 
 
 ## Native evidence
 
-The homepage uses live HTML, CSS, and generated document payload data rather than pretending a screenshot is interactive. The press kit also includes native stills captured from a fresh local build; native app verification remains a separate release gate, and the current payload follows the 1.0.27 source commit 4b7f128.
+The homepage uses live HTML, CSS, and generated document payload data rather than pretending a screenshot is interactive. The press kit also includes native stills captured from a fresh local build; native app verification remains a separate release gate, and the current payload follows the 1.0.30 source commit 0ffaef8.
 
 The approved Quick Look, Finder, conflict, density, structural zoom, theme, split view, terminal, and motion checks remain outside the website and are not represented as shipped evidence here.
 
 ## Payload provenance
 
-- Native source commit: 4b7f1280fedfeff56b0823aaf10798a274b57463
-- Payload generated: 2026-11-26T21:46:37.720Z
+- Native source commit: 0ffaef8cd57de220685ef27c4dc5d878f270b05a
+- Payload generated: 2026-12-02T21:07:15.366Z
 - Native working tree dirty at generation: no
 
 The technical site budgets, accessibility audits, Markdown mirrors, llms.txt, RSS, and OG images are generated and verified locally. Checksum, signature, notarization, and stapling evidence exists for the public artifact; clean-machine download and install verification remains pending.

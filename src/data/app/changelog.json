@@ -2,6 +2,78 @@
   "source": "CHANGELOG.md",
   "entries": [
     {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Typing with Find open updates the matches in place. After you close Find, ⌘G still takes you to the next match."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Scrolling just after typing keeps the line you scrolled to while the document finishes updating."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Find in Selection uses the text you selected in the active pane. Replace All stays within that selection."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Each split pane keeps its own selection and reading position when another app edits the file. Closing the split keeps your place in the active pane."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Discarding edits after a split-pane Replace All restores the saved text without crashing."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "When another app saves the same text, Downright treats it as saved. Undo still works and prompts you to save if you close with earlier text."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Downright shows a warning if it can’t read an external change. Your edits and any pending conflict stay available while it waits for a readable version."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Tidy refreshes a preview that changed while you were reviewing it. Table edits apply in one undo step when you click Done. Cancel discards the draft."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "Workspace search opens the correct word and line in UTF-16 files and files with mixed line endings."
+    },
+    {
+      "version": "1.0.30",
+      "date": "2026-12-02",
+      "kind": "Fixed",
+      "summary": "An animated image you started keeps playing when you edit elsewhere in the document."
+    },
+    {
+      "version": "1.0.28",
+      "date": null,
+      "kind": "Added",
+      "summary": "Simplified Chinese (zh-Hans) localization for the macOS app and Quick Look preview extension, including menus, settings, panels, alerts, and bilingual Command Palette search. Downright follows the macOS language by default and adds an explicit language selector in Settings → General → Language."
+    },
+    {
+      "version": "1.0.28",
+      "date": null,
+      "kind": "Added",
+      "summary": "Thanks to [@DHKun](https://github.com/DHKun) for the translation and localization work."
+    },
+    {
       "version": "1.0.27",
       "date": "2026-11-26",
       "kind": "Fixed",
@@ -620,6 +692,6 @@
       "summary": "Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned)."
     }
   ],
-  "sourceCommit": "4b7f1280fedfeff56b0823aaf10798a274b57463",
-  "generatedAt": "2026-11-26T21:46:37.720Z"
+  "sourceCommit": "0ffaef8cd57de220685ef27c4dc5d878f270b05a",
+  "generatedAt": "2026-12-02T21:07:15.366Z"
 }

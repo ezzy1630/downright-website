@@ -2,6 +2,54 @@
 
 Generated from the native app CHANGELOG.md payload.
 
+## 1.0.30 · Fixed
+
+Typing with Find open updates the matches in place. After you close Find, ⌘G still takes you to the next match.
+
+## 1.0.30 · Fixed
+
+Scrolling just after typing keeps the line you scrolled to while the document finishes updating.
+
+## 1.0.30 · Fixed
+
+Find in Selection uses the text you selected in the active pane. Replace All stays within that selection.
+
+## 1.0.30 · Fixed
+
+Each split pane keeps its own selection and reading position when another app edits the file. Closing the split keeps your place in the active pane.
+
+## 1.0.30 · Fixed
+
+Discarding edits after a split-pane Replace All restores the saved text without crashing.
+
+## 1.0.30 · Fixed
+
+When another app saves the same text, Downright treats it as saved. Undo still works and prompts you to save if you close with earlier text.
+
+## 1.0.30 · Fixed
+
+Downright shows a warning if it can’t read an external change. Your edits and any pending conflict stay available while it waits for a readable version.
+
+## 1.0.30 · Fixed
+
+Tidy refreshes a preview that changed while you were reviewing it. Table edits apply in one undo step when you click Done. Cancel discards the draft.
+
+## 1.0.30 · Fixed
+
+Workspace search opens the correct word and line in UTF-16 files and files with mixed line endings.
+
+## 1.0.30 · Fixed
+
+An animated image you started keeps playing when you edit elsewhere in the document.
+
+## 1.0.28 · Added
+
+Simplified Chinese (zh-Hans) localization for the macOS app and Quick Look preview extension, including menus, settings, panels, alerts, and bilingual Command Palette search. Downright follows the macOS language by default and adds an explicit language selector in Settings → General → Language.
+
+## 1.0.28 · Added
+
+Thanks to [@DHKun](https://github.com/DHKun) for the translation and localization work.
+
 ## 1.0.27 · Fixed
 
 The Downright disk image is now signed so macOS can verify the download itself.
@@ -414,4 +462,4 @@ Clicking a link, footnote, task, or heading teleported the camera. Every in-docu
 
 Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned).
 
-Source commit: 4b7f1280fedfeff56b0823aaf10798a274b57463
+Source commit: 0ffaef8cd57de220685ef27c4dc5d878f270b05a
