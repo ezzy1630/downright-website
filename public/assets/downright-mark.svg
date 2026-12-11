@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <title>Downright</title>
+  <defs>
+    <linearGradient id="tile" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbf9f4"/>
+      <stop offset="1" stop-color="#e9e2d5"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="512" y1="204" x2="512" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#24406b"/>
+      <stop offset="1" stop-color="#0d1b33"/>
+    </linearGradient>
+    <linearGradient id="live" x1="517" y1="485" x2="517" y2="539" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4e95ff"/>
+      <stop offset="1" stop-color="#1b5ff2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#tile)"/>
+  <rect x="222" y="204" width="104" height="616" rx="52" fill="url(#ink)"/>
+  <path d="M428 204H540C617.54 204 685.63 237.77 733.44 294.97C780.77 351.59 806 428.17 806 512C806 595.83 780.77 672.41 733.44 729.03C685.63 786.23 617.54 820 540 820H428A52 52 0 0 1 428 716H540C586.01 716 625.12 696.46 653.65 662.33C669.97 642.81 702 595.17 702 512C702 428.83 669.97 381.19 653.65 361.67C625.12 327.54 586.01 308 540 308H428A52 52 0 0 1 428 204Z" fill="url(#ink)"/>
+  <rect x="404" y="395" width="226" height="54" rx="27" fill="#93a2ba"/>
+  <rect x="404" y="485" width="226" height="54" rx="27" fill="url(#live)"/>
+  <rect x="404" y="575" width="150" height="54" rx="27" fill="#93a2ba"/>
+</svg>

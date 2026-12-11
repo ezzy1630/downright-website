@@ -61,7 +61,7 @@ export function initBrandTile(root: ParentNode = document): () => void {
         const moving = mRotX || mRotY || mLift || mParX || mParY;
 
         const card = el.querySelector<HTMLElement>(".brand-symbol__card");
-        const pills = el.querySelector<HTMLElement>(".brand-pills");
+        const lines = el.querySelector<HTMLElement>(".brand-lines");
 
         if (card) {
           card.style.setProperty("--tilt-x", `${state.rotX.value.toFixed(2)}deg`);
@@ -69,9 +69,9 @@ export function initBrandTile(root: ParentNode = document): () => void {
           card.style.setProperty("--lift-z", `${state.liftZ.value.toFixed(2)}px`);
         }
 
-        if (pills) {
-          pills.style.setProperty("--parallax-x", `${state.parallaxX.value.toFixed(2)}px`);
-          pills.style.setProperty("--parallax-y", `${state.parallaxY.value.toFixed(2)}px`);
+        if (lines) {
+          lines.style.setProperty("--parallax-x", `${state.parallaxX.value.toFixed(2)}px`);
+          lines.style.setProperty("--parallax-y", `${state.parallaxY.value.toFixed(2)}px`);
         }
 
         if (moving) {

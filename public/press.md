@@ -30,7 +30,7 @@ Downright Markdown is a native macOS document surface for the Markdown files peo
 - Social cut: [/assets/downright-social-15s.mp4](/assets/downright-social-15s.mp4)
 - README demo: [/assets/downright-readme-10s.mp4](/assets/downright-readme-10s.mp4)
 - App icon: [/assets/downright-app-icon.png](/assets/downright-app-icon.png)
-- Vector mark: [/favicon.svg](/favicon.svg)
+- Vector mark: [/assets/downright-mark.svg](/assets/downright-mark.svg)
 - Native document/review still: [/assets/downright-native-document-review.jpg](/assets/downright-native-document-review.jpg)
 - Start-window still: [/assets/downright-native-start-window.jpg](/assets/downright-native-start-window.jpg)
 - Renderer showcase: [/assets/downright-renderer-showcase.png](/assets/downright-renderer-showcase.png)

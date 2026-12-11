@@ -92,18 +92,14 @@ export function fit(content, { role, maxWidth, maxLines, sizes, tracking = 0 }) 
 }
 
 /**
- * The canonical mark, reused from the favicon so the geometry has one source.
- * The favicon picks its accent with a prefers-color-scheme media query; resvg
- * has no viewing context to resolve that against, so the dark-mode accent is
- * inlined here — these cards are always composed on the Warm Dark ground.
+ * The mark, reused from the favicon so the geometry has one source. A shared
+ * card is shown at about half size, where the favicon's drawing holds up best.
  */
-function brandMark(x, y, size, accent) {
+function brandMark(x, y, size) {
   const source = readFileSync(join(root, "public/favicon.svg"), "utf8");
   const body = source
     .replace(/^[\s\S]*?<\/defs>/, "")
-    .replace(/<style>[\s\S]*?<\/style>/, "")
-    .replace(/<\/svg>\s*$/, "")
-    .replace(/class="fav-accent"/g, `fill="${accent}"`);
+    .replace(/<\/svg>\s*$/, "");
   const defs = source.match(/<defs>[\s\S]*?<\/defs>/)?.[0] ?? "";
   return `${defs}<g transform="translate(${x} ${y}) scale(${round(size / 32)})">${body}</g>`;
 }
@@ -189,7 +185,7 @@ export function renderCard({ eyebrow, headline, kicker, palette: p }) {
     // rather than on a flat field.
     `<defs><radialGradient id="bloom" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="${p.accent}" stop-opacity="0.20"/><stop offset="100%" stop-color="${p.accent}" stop-opacity="0"/></radialGradient></defs>`,
     `<ellipse cx="934" cy="311" rx="420" ry="340" fill="url(#bloom)"/>`,
-    brandMark(M, 62, 40, p.accent),
+    brandMark(M, 62, 40),
     text("Downright", { x: M + 54, y: 90, role: "bodyBold", size: 26, fill: p.heading }),
     text(eyebrow.toUpperCase(), { x: M, y: eyebrowBaseline, role: "monoMedium", size: EYEBROW, fill: p.accent, tracking: 2.2 }),
   ];

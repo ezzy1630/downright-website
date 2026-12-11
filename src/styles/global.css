@@ -501,14 +501,14 @@ ol {
   border-radius: 9px;
 }
 
-/* 2.5D Parallax Pills & Trenches */
-.brand-pills {
+/* The mark's document lines, drifting past the tile as it tilts. */
+.brand-lines {
   transform: translate(var(--parallax-x, 0px), var(--parallax-y, 0px));
   transform-origin: center;
   transition: transform 0.08s linear;
 }
 
-.brand-pill--accent {
+.brand-line--accent {
   fill: var(--accent, #307afe);
   transition: fill 0.3s var(--ease-decelerate), filter var(--motion-standard) var(--ease-decelerate);
 }
@@ -524,8 +524,8 @@ ol {
   .brand-symbol,
   .brand-symbol__card,
   .brand-symbol__shadow,
-  .brand-pills,
-  .brand-pill--accent {
+  .brand-lines,
+  .brand-line--accent {
     transition: none !important;
     transform: none !important;
   }
