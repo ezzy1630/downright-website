@@ -13,14 +13,14 @@ This is the current launch record for the approved site plan. The site does not 
 
 ## Native evidence
 
-The homepage uses live HTML, CSS, and generated document payload data rather than pretending a screenshot is interactive. The press kit also includes native stills captured from a fresh local build; native app verification remains a separate release gate, and the current payload follows the 1.1.0 source commit 75c5cf8.
+The homepage uses live HTML, CSS, and generated document payload data rather than pretending a screenshot is interactive. The press kit also includes native stills captured from a fresh local build; native app verification remains a separate release gate, and the current payload follows the 1.1.1 source commit 0f85dbe.
 
 The approved Quick Look, Finder, conflict, density, structural zoom, theme, split view, terminal, and motion checks remain outside the website and are not represented as shipped evidence here.
 
 ## Payload provenance
 
-- Native source commit: 75c5cf8b638aaf2ca9f616dc32249a921681c259
-- Payload generated: 2026-12-12T21:29:11.756Z
+- Native source commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
+- Payload generated: 2026-12-13T07:21:56.502Z
 - Native working tree dirty at generation: no
 
 The technical site budgets, accessibility audits, Markdown mirrors, llms.txt, RSS, and OG images are generated and verified locally. Checksum, signature, notarization, and stapling evidence exists for the public artifact; clean-machine download and install verification remains pending.

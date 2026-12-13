@@ -2,6 +2,42 @@
   "source": "CHANGELOG.md",
   "entries": [
     {
+      "version": "1.1.1",
+      "date": "2026-12-12",
+      "kind": "Fixed",
+      "summary": "The close, minimize and zoom buttons on the start window respond to clicks."
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-12-12",
+      "kind": "Fixed",
+      "summary": "A window saved larger than the screen comes back within it, so you can reach every edge and resize it."
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-12-12",
+      "kind": "Fixed",
+      "summary": "Restoring a session with many documents no longer stalls the launch. Only the document on screen loads right away; each of the others loads when you first select its tab."
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-12-12",
+      "kind": "Fixed",
+      "summary": "The Document and Source labels in the toolbar stay readable when the window is in the background, in light and dark appearance, and with Increase Contrast turned on."
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-12-12",
+      "kind": "Fixed",
+      "summary": "The document name in the toolbar takes the width it needs. Short names no longer sit in a wide empty box, and long names aren't cut off while there's room for them."
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-12-12",
+      "kind": "Fixed",
+      "summary": "Open documents follow Increase Contrast and Reduce Transparency as soon as you change them in System Settings."
+    },
+    {
       "version": "1.1.0",
       "date": "2026-12-12",
       "kind": "Added",
@@ -1166,6 +1202,6 @@
       "summary": "Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned)."
     }
   ],
-  "sourceCommit": "75c5cf8b638aaf2ca9f616dc32249a921681c259",
-  "generatedAt": "2026-12-12T21:29:11.756Z"
+  "sourceCommit": "0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888",
+  "generatedAt": "2026-12-13T07:21:56.502Z"
 }

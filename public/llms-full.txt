@@ -29,7 +29,7 @@ These tools do not star repositories or change GitHub accounts. Agents without W
 - https://downright.cc/llms-full.txt - this file followed by every Markdown page below, in one document
 - https://downright.cc/ - product argument and interactive document demos
 - https://downright.cc/download/ - signed macOS download and install choices
-- https://github.com/ezzy1630/Downright/releases/tag/auto-75c5cf8b638aaf2ca9f616dc32249a921681c259 - current release notes
+- https://github.com/ezzy1630/Downright/releases/tag/auto-0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888 - current release notes
 - https://downright.cc/releases/1.0.16/ - historical 1.0.16 release record
 - https://downright.cc/themes/ - six source-derived themes
 - https://downright.cc/changelog/ - generated native-app changelog
@@ -61,8 +61,8 @@ These tools do not star repositories or change GitHub accounts. Agents without W
 
 ## Source and evidence
 
-- App payload commit: 75c5cf8b638aaf2ca9f616dc32249a921681c259
-- Payload generated: 2026-12-12T21:29:11.756Z
+- App payload commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
+- Payload generated: 2026-12-13T07:21:56.502Z
 - Historical benchmark corpus: 120,825 characters / 4,885 lines
 - Historical benchmark date: 2026-08-06
 - Historical benchmark qualification: Historical baseline only. Not a cross-machine claim.
@@ -165,8 +165,8 @@ Apple M4 / macOS 27.0, 2026-10-27. p95 latency, fastest baseline versus slowest 
 ## Source
 
 - Repository: https://github.com/ezzy1630/Downright
-- App payload commit: 75c5cf8b638aaf2ca9f616dc32249a921681c259
-- App payload generated: 2026-12-12T21:29:11.756Z
+- App payload commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
+- App payload generated: 2026-12-13T07:21:56.502Z
 - Supported extensions: .md .markdown .mdown .mkd .mdx .mdc .qmd .rmd
 
 Download: https://github.com/ezzy1630/Downright/releases/latest/download/Downright.dmg
@@ -256,6 +256,30 @@ Source: https://downright.cc/changelog.md
 # Downright changelog
 
 Generated from the native app CHANGELOG.md payload.
+
+## 1.1.1 · Fixed
+
+The close, minimize and zoom buttons on the start window respond to clicks.
+
+## 1.1.1 · Fixed
+
+A window saved larger than the screen comes back within it, so you can reach every edge and resize it.
+
+## 1.1.1 · Fixed
+
+Restoring a session with many documents no longer stalls the launch. Only the document on screen loads right away; each of the others loads when you first select its tab.
+
+## 1.1.1 · Fixed
+
+The Document and Source labels in the toolbar stay readable when the window is in the background, in light and dark appearance, and with Increase Contrast turned on.
+
+## 1.1.1 · Fixed
+
+The document name in the toolbar takes the width it needs. Short names no longer sit in a wide empty box, and long names aren't cut off while there's room for them.
+
+## 1.1.1 · Fixed
+
+Open documents follow Increase Contrast and Reduce Transparency as soon as you change them in System Settings.
 
 ## 1.1.0 · Added
 
@@ -1033,7 +1057,7 @@ Clicking a link, footnote, task, or heading teleported the camera. Every in-docu
 
 Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned).
 
-Source commit: 75c5cf8b638aaf2ca9f616dc32249a921681c259
+Source commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
 
 ---
 
@@ -1467,14 +1491,14 @@ This is the current launch record for the approved site plan. The site does not 
 
 ## Native evidence
 
-The homepage uses live HTML, CSS, and generated document payload data rather than pretending a screenshot is interactive. The press kit also includes native stills captured from a fresh local build; native app verification remains a separate release gate, and the current payload follows the 1.1.0 source commit 75c5cf8.
+The homepage uses live HTML, CSS, and generated document payload data rather than pretending a screenshot is interactive. The press kit also includes native stills captured from a fresh local build; native app verification remains a separate release gate, and the current payload follows the 1.1.1 source commit 0f85dbe.
 
 The approved Quick Look, Finder, conflict, density, structural zoom, theme, split view, terminal, and motion checks remain outside the website and are not represented as shipped evidence here.
 
 ## Payload provenance
 
-- Native source commit: 75c5cf8b638aaf2ca9f616dc32249a921681c259
-- Payload generated: 2026-12-12T21:29:11.756Z
+- Native source commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
+- Payload generated: 2026-12-13T07:21:56.502Z
 - Native working tree dirty at generation: no
 
 The technical site budgets, accessibility audits, Markdown mirrors, llms.txt, RSS, and OG images are generated and verified locally. Checksum, signature, notarization, and stapling evidence exists for the public artifact; clean-machine download and install verification remains pending.

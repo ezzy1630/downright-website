@@ -2,6 +2,30 @@
 
 Generated from the native app CHANGELOG.md payload.
 
+## 1.1.1 · Fixed
+
+The close, minimize and zoom buttons on the start window respond to clicks.
+
+## 1.1.1 · Fixed
+
+A window saved larger than the screen comes back within it, so you can reach every edge and resize it.
+
+## 1.1.1 · Fixed
+
+Restoring a session with many documents no longer stalls the launch. Only the document on screen loads right away; each of the others loads when you first select its tab.
+
+## 1.1.1 · Fixed
+
+The Document and Source labels in the toolbar stay readable when the window is in the background, in light and dark appearance, and with Increase Contrast turned on.
+
+## 1.1.1 · Fixed
+
+The document name in the toolbar takes the width it needs. Short names no longer sit in a wide empty box, and long names aren't cut off while there's room for them.
+
+## 1.1.1 · Fixed
+
+Open documents follow Increase Contrast and Reduce Transparency as soon as you change them in System Settings.
+
 ## 1.1.0 · Added
 
 Navigate → Review Changes shows what changed in each passage when another app edits your file. Keep the new wording, restore the old text, or leave a comment. Copy Comments collects your feedback. Undo works for both Keep and Restore.
@@ -778,4 +802,4 @@ Clicking a link, footnote, task, or heading teleported the camera. Every in-docu
 
 Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned).
 
-Source commit: 75c5cf8b638aaf2ca9f616dc32249a921681c259
+Source commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
