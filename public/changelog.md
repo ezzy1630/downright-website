@@ -2,6 +2,74 @@
 
 Generated from the native app CHANGELOG.md payload.
 
+## 1.1.3 · Fixed
+
+Typing with an input method, such as Chinese Pinyin, no longer makes paragraphs overlap, shows Markdown symbols across the page or scrolls it while you compose.
+
+## 1.1.3 · Fixed
+
+Typing a character next to a formula and deleting it right away no longer leaves the formula as plain Markdown.
+
+## 1.1.3 · Fixed
+
+Splitting an editor keeps the keyboard where you were working. Interrupted swipes return the page, and a new change notice no longer disappears when an older one finishes fading.
+
+## 1.1.3 · Fixed
+
+Drag a file toward the edge of the page to scroll. Dropping it in a split view places the caret in the pane you dropped it on, not the one you last typed in.
+
+## 1.1.3 · Fixed
+
+Downright leaves candidate selection and keyboard navigation to the input method while you compose text. Cut waits for the clipboard to accept the selection before removing it.
+
+## 1.1.3 · Fixed
+
+Source line numbers and wrap arrows follow the actual text rows, including the last paragraph and lines with a mix of Chinese, Latin text and emoji.
+
+## 1.1.3 · Fixed
+
+Quick Look releases the previous file sooner and limits how much of a large file it parses. Plain-text fallback keeps your selection, and heading shortcuts stay in the preview.
+
+## 1.1.3 · Fixed
+
+External edits now refresh everything a Markdown change affects, including text after an opening code fence. Accents that change Unicode form also update the affected ranges.
+
+## 1.1.3 · Fixed
+
+Version History keeps the files behind listed versions when it cannot save a cleanup, and retries later.
+
+## 1.1.3 · Fixed
+
+HTML export from the terminal refuses to overwrite your Markdown input. Checking a folder now reads one file at a time and finishes immediately for an empty folder.
+
+## 1.1.3 · Fixed
+
+A broken link no longer resets the current tab, split panes or undo history. If a file disappears just as you choose Take Theirs, your edits stay open.
+
+## 1.1.3 · Fixed
+
+Autosave waits for an input method to finish composing text and respects turning it off between an edit and the next save.
+
+## 1.1.3 · Changed
+
+After an update, What's New ends with a link to star Downright on GitHub. It stops appearing once you've used it.
+
+## 1.1.2 · Fixed
+
+Settings keeps the size you give it. Switching panes no longer snaps the window back to a fixed size, a pane makes the window taller only when its settings wouldn't fit, and Settings reopens at the size you left it.
+
+## 1.1.2 · Fixed
+
+Settings panes no longer show a scroll bar when there's nothing to scroll.
+
+## 1.1.2 · Fixed
+
+The icons in the round toolbar buttons, such as Find, stay centered in their circles.
+
+## 1.1.2 · Fixed
+
+Superscript numbers such as 10¹⁸ sit at one height and no longer leave a gap after them in the Reading typography preset.
+
 ## 1.1.1 · Fixed
 
 The close, minimize and zoom buttons on the start window respond to clicks.
@@ -802,4 +870,4 @@ Clicking a link, footnote, task, or heading teleported the camera. Every in-docu
 
 Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned).
 
-Source commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
+Source commit: a37cbc72b0a4d3ede54432687f4b66d6c5d13c91

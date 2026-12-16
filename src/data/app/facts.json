@@ -1,9 +1,9 @@
 {
-  "sourceCommit": "0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888",
-  "generatedAt": "2026-12-13T07:21:56.502Z",
+  "sourceCommit": "a37cbc72b0a4d3ede54432687f4b66d6c5d13c91",
+  "generatedAt": "2026-12-16T22:41:28.277Z",
   "sourceWorkingTreeDirty": false,
-  "version": "1.1.1",
-  "currentProjectVersion": "715",
+  "version": "1.1.3",
+  "currentProjectVersion": "745",
   "minimumMacOS": "14.0",
   "license": "MIT",
   "artifactName": "Downright.dmg",

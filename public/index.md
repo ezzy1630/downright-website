@@ -57,8 +57,8 @@ Apple M4 / macOS 27.0, 2026-10-27. p95 latency, fastest baseline versus slowest 
 ## Source
 
 - Repository: https://github.com/ezzy1630/Downright
-- App payload commit: 0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888
-- App payload generated: 2026-12-13T07:21:56.502Z
+- App payload commit: a37cbc72b0a4d3ede54432687f4b66d6c5d13c91
+- App payload generated: 2026-12-16T22:41:28.277Z
 - Supported extensions: .md .markdown .mdown .mkd .mdx .mdc .qmd .rmd
 
 Download: https://github.com/ezzy1630/Downright/releases/latest/download/Downright.dmg

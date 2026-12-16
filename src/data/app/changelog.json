@@ -2,6 +2,108 @@
   "source": "CHANGELOG.md",
   "entries": [
     {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Typing with an input method, such as Chinese Pinyin, no longer makes paragraphs overlap, shows Markdown symbols across the page or scrolls it while you compose."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Typing a character next to a formula and deleting it right away no longer leaves the formula as plain Markdown."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Splitting an editor keeps the keyboard where you were working. Interrupted swipes return the page, and a new change notice no longer disappears when an older one finishes fading."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Drag a file toward the edge of the page to scroll. Dropping it in a split view places the caret in the pane you dropped it on, not the one you last typed in."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Downright leaves candidate selection and keyboard navigation to the input method while you compose text. Cut waits for the clipboard to accept the selection before removing it."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Source line numbers and wrap arrows follow the actual text rows, including the last paragraph and lines with a mix of Chinese, Latin text and emoji."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Quick Look releases the previous file sooner and limits how much of a large file it parses. Plain-text fallback keeps your selection, and heading shortcuts stay in the preview."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "External edits now refresh everything a Markdown change affects, including text after an opening code fence. Accents that change Unicode form also update the affected ranges."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Version History keeps the files behind listed versions when it cannot save a cleanup, and retries later."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "HTML export from the terminal refuses to overwrite your Markdown input. Checking a folder now reads one file at a time and finishes immediately for an empty folder."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "A broken link no longer resets the current tab, split panes or undo history. If a file disappears just as you choose Take Theirs, your edits stay open."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Fixed",
+      "summary": "Autosave waits for an input method to finish composing text and respects turning it off between an edit and the next save."
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "kind": "Changed",
+      "summary": "After an update, What's New ends with a link to star Downright on GitHub. It stops appearing once you've used it."
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-12-14",
+      "kind": "Fixed",
+      "summary": "Settings keeps the size you give it. Switching panes no longer snaps the window back to a fixed size, a pane makes the window taller only when its settings wouldn't fit, and Settings reopens at the size you left it."
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-12-14",
+      "kind": "Fixed",
+      "summary": "Settings panes no longer show a scroll bar when there's nothing to scroll."
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-12-14",
+      "kind": "Fixed",
+      "summary": "The icons in the round toolbar buttons, such as Find, stay centered in their circles."
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-12-14",
+      "kind": "Fixed",
+      "summary": "Superscript numbers such as 10¹⁸ sit at one height and no longer leave a gap after them in the Reading typography preset."
+    },
+    {
       "version": "1.1.1",
       "date": "2026-12-12",
       "kind": "Fixed",
@@ -1202,6 +1304,6 @@
       "summary": "Stray shading blocks beside and below code blocks. TextKit 2 composites each layout fragment as an independent, lazily-rendered surface, and the code block's closing fence claimed a tinted surface taller than its own band (to make room for its copy control) - a fill that reached past the block's edge and wasn't always painted over when the neighbouring fragment didn't redraw in the same pass. The band now paints exactly its own frame: header and footer round only their *outer* corners, the edges they share with code lines are square and butt flush, and the footer's copy control collapses to fit its thin band instead of forcing the fill to overhang (geometry regression-pinned)."
     }
   ],
-  "sourceCommit": "0f85dbef5d7f4fbe077c939b3b2b3bc12a3ba888",
-  "generatedAt": "2026-12-13T07:21:56.502Z"
+  "sourceCommit": "a37cbc72b0a4d3ede54432687f4b66d6c5d13c91",
+  "generatedAt": "2026-12-16T22:41:28.277Z"
 }
